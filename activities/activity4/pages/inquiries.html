@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rental Inquiries | AniLend</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css" />
+</head>
+
+<body>
+    <header>
+        <a href="../index.html" class="site-name">AniLend</a>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../app.html">Catalog</a>
+            <a href="lend.html">Lend</a>
+            <a href="inquiries.html" aria-current="page">Rental Inquiries</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Rental Inquiries</h1>
+        <p class="page-intro">Review incoming requests saved in this browser. Accept or decline pending requests, then mark accepted requests as returned. These demo actions do not notify the borrower.</p>
+
+        <section class="inquiries-card">
+            <p id="inquiries-message" class="confirmation-text" role="status" hidden></p>
+            <section class="inquiry-list-section" aria-label="Active rental requests">
+                <h2>Active requests</h2>
+                <div id="inquiries-list"></div>
+            </section>
+            <section class="inquiry-history-section" aria-label="Rental request history">
+                <h2>Request history</h2>
+                <div id="inquiries-history-list"></div>
+            </section>
+        </section>
+    </main>
+    <script src="../script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | NKinzo Archive</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Leaflet map stylesheet -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+    <script src="js/audio.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            NKINZO<span>.ARCHIVE</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="home.html">ABOUT</a>
+            <a href="portfolio.html">PORTFOLIO</a>
+            <a href="contact.html" class="active">CONTACT</a>
+        </div>
+    </nav>
+
+    <main class="contact-page">
+
+        <header class="contact-heading">
+            <p class="eyebrow">PERSONAL ARCHIVE / 004</p>
+            <h1>LOCATION <span>DATABASE.</span></h1>
+            <p>
+                Explore important places around Northern Bukidnon
+                State College and Manolo Fortich, Bukidnon.
+            </p>
+        </header>
+
+        <section class="map-section">
+
+            <div class="map-topbar">
+                <div>
+                    <p class="eyebrow">INTERACTIVE LOCATION SYSTEM</p>
+                    <h2>AREA MAP.</h2>
+                </div>
+
+                <span>MANOLO FORTICH / BUKIDNON</span>
+            </div>
+
+            <div id="map"></div>
+
+            <div class="map-footer">
+                <span>10 LOCATION RECORDS</span>
+                <span>POWERED BY LEAFLET + OPENSTREETMAP</span>
+            </div>
+
+        </section>
+
+        <section class="contact-info">
+            <p class="eyebrow">CONTACT INFORMATION</p>
+            <h2>LET'S CONNECT.</h2>
+
+            <p>
+                Interested in my projects or want to get in touch?
+                Feel free to contact me.
+            </p>
+
+            <p>EMAIL: [rogerthatcrosby@gmail.com]</p>
+            <p>LOCATION: MANOLO FORTICH, BUKIDNON</p>
+        </section>
+
+        <footer class="footer">
+            <p>NKINZO © 2026 — PERSONAL ARCHIVE</p>
+            <a href="index.html">BACK TO HOME ↗</a>
+        </footer>
+
+    </main>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Our map functionality -->
+    <script src="js/map.js"></script>
+
+</body>
+</html>

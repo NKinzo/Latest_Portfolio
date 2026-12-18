@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Sprayer detail</title>
+  <desc id="desc">Close view of a backpack sprayer tank, straps, and spray wand.</desc>
+  <rect width="640" height="420" rx="24" fill="#e9eddf"/>
+  <path d="M0 320c112-35 220-28 324 2s211 32 316 1v97H0z" fill="#c5d5ad"/>
+  <path d="M209 101c0-21 17-38 38-38h124c21 0 38 17 38 38v212H209z" fill="#4f803f"/>
+  <path d="M238 103c0-12 10-22 22-22h98c12 0 22 10 22 22v31H238z" fill="#83a85c"/>
+  <path d="M232 161h154v103H232z" fill="#6d9a4c"/>
+  <path d="M254 184h109m-109 23h109m-109 23h109" stroke="#b3ca8d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M207 120c-37 2-55 28-51 63l12 92m245-155c36 3 52 28 49 61l-11 94" fill="none" stroke="#394a37" stroke-width="19" stroke-linecap="round"/>
+  <path d="M273 312v37m95-37v37m-95 0h95" fill="none" stroke="#354737" stroke-width="15" stroke-linecap="round"/>
+  <path d="m388 165 83-63 66 8" fill="none" stroke="#33453b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m532 110 30-2m-30 15 25 10m-37-23 13-22" stroke="#73a9a0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M89 352c22-18 44-18 67 0m332 0c22-18 44-18 67 0" fill="none" stroke="#809568" stroke-width="7" stroke-linecap="round"/>
+</svg>

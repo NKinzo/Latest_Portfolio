@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Other farm equipment</title>
+  <desc id="desc">A gear and growing plant represent general farm equipment.</desc>
+  <rect width="640" height="420" rx="24" fill="#e8eddf"/>
+  <circle cx="520" cy="82" r="37" fill="#f3cf75"/>
+  <path d="M0 278c103-48 198-50 302-14s210 38 338-7v163H0z" fill="#d0dfbd"/>
+  <path d="M0 334c112-27 224-17 332 12s195 30 308 1v73H0z" fill="#b3c998"/>
+  <g fill="#476f3e">
+    <rect x="299" y="105" width="42" height="70" rx="8"/>
+    <rect x="299" y="245" width="42" height="70" rx="8"/>
+    <rect x="250" y="154" width="42" height="70" rx="8" transform="rotate(-90 271 189)"/>
+    <rect x="348" y="196" width="42" height="70" rx="8" transform="rotate(-90 369 231)"/>
+    <rect x="265" y="125" width="42" height="70" rx="8" transform="rotate(-45 286 160)"/>
+    <rect x="333" y="225" width="42" height="70" rx="8" transform="rotate(-45 354 260)"/>
+    <rect x="333" y="125" width="42" height="70" rx="8" transform="rotate(45 354 160)"/>
+    <rect x="265" y="225" width="42" height="70" rx="8" transform="rotate(45 286 260)"/>
+    <circle cx="320" cy="210" r="78"/>
+  </g>
+  <circle cx="320" cy="210" r="47" fill="#e8eddf"/>
+  <path d="M320 237v-46m0 22c-20 0-31-10-34-27 19 0 30 9 34 27m0-7c1-18 12-27 31-27-3 17-13 27-31 27" fill="none" stroke="#799567" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 311c23-21 45-21 67 0m-48 26c19-16 37-16 55 0m355-24c22-19 42-19 63 0" fill="none" stroke="#83996e" stroke-width="6" stroke-linecap="round"/>
+</svg>

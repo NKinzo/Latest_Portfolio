@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Generator detail</title>
+  <desc id="desc">Close view of a portable generator's control panel and outlets.</desc>
+  <rect width="640" height="420" rx="24" fill="#f1eadb"/>
+  <path d="M0 316c112-37 220-29 324 0s210 32 316 4v100H0z" fill="#c8d5b1"/>
+  <path d="M116 132h408v197H116z" rx="18" fill="#c96d39"/>
+  <path d="M144 160h352v135H144z" fill="#df8b4e"/>
+  <path d="M175 181h197v93H175z" fill="#34463d"/>
+  <rect x="193" y="199" width="70" height="55" rx="6" fill="#53665a"/>
+  <path d="m204 233 20-20 17 11 13-16" fill="none" stroke="#b9d1a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="302" cy="207" r="10" fill="#f2cc71"/>
+  <circle cx="336" cy="207" r="10" fill="#a9b29d"/>
+  <path d="M397 183h76v97h-76z" fill="#34463d"/>
+  <circle cx="435" cy="216" r="20" fill="#82917b"/>
+  <circle cx="435" cy="216" r="8" fill="#354a37"/>
+  <path d="M413 251h44m-22-20v40" stroke="#c7d2c0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M152 130v-24h337v24m-286 199v35m186-35v35m-220 0h258" fill="none" stroke="#34463d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="176" cy="313" r="23" fill="#29332d"/>
+  <circle cx="461" cy="313" r="23" fill="#29332d"/>
+  <path d="M76 358c18-15 37-15 56 0m407-1c19-16 39-16 58 0" fill="none" stroke="#829568" stroke-width="7" stroke-linecap="round"/>
+</svg>

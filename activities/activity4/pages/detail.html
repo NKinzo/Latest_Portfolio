@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tool Details | AniLend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="site-name">AniLend</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../app.html" aria-current="location">Catalog</a>
+      <a href="lend.html">Lend</a>
+      <a href="inquiries.html">Rental Inquiries</a>
+    </nav>
+  </header>
+
+  <main>
+    <a href="../app.html" class="back-link">&larr; Back to Catalog</a>
+    <h1 id="tool-name">Tool Details</h1>
+    <div id="tool-info" class="tool-layout">
+      <section class="tool-main-column" aria-label="Equipment details">
+        <img id="main-photo" src="../images/tiller.jpg" alt="Tool photo" />
+        <div id="thumb-list" role="group" aria-label="Tool photos" hidden></div>
+
+        <div class="tool-summary">
+          <p><strong>Category:</strong> <span id="tool-category"></span></p>
+          <p id="tool-rate"></p>
+          <section class="description-card">
+            <h2>Description</h2>
+            <p id="tool-description"></p>
+          </section>
+          <section class="condition-card">
+            <h2>Condition</h2>
+            <p id="tool-condition"></p>
+          </section>
+        </div>
+      </section>
+      <div class="tool-side-column">
+        <section class="pickup-card">
+          <h2>Pickup Location</h2>
+          <iframe id="pickup-map" title="Pickup location map" loading="lazy"></iframe>
+          <p id="tool-pickup"></p>
+        </section>
+        <section class="inquiry-card">
+          <h2>Request to Rent</h2>
+
+          <label for="inquiry-start-date">Rental start date</label>
+          <input type="date" id="inquiry-start-date" aria-required="true" aria-describedby="inquiry-start-date-error" />
+          <p id="inquiry-start-date-error" class="error-text" role="alert" hidden>Choose a start date that is today or later.</p>
+
+          <label for="inquiry-end-date">Rental end date</label>
+          <input type="date" id="inquiry-end-date" aria-required="true" aria-describedby="inquiry-end-date-error" />
+          <p id="inquiry-end-date-error" class="error-text" role="alert" hidden>Choose an end date on or after the start date.</p>
+
+          <p id="rental-estimate" class="rental-estimate" aria-live="polite">Choose a valid rental start and end date to see the estimate.</p>
+
+          <label for="inquiry-description">Request details</label>
+          <input type="text" id="inquiry-description" maxlength="300" aria-required="true" placeholder="Example: I need it to prepare my rice field" />
+
+          <button type="button" onclick="submitInquiry()">Submit Inquiry</button>
+          <p id="inquiry-confirmation" class="confirmation-text" role="status" hidden></p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="../script.js"></script>
+</body>
+
+</html>

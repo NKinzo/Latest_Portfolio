@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lend Equipment | AniLend</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../styles.css" />
+</head>
+
+<body>
+    <header>
+        <a href="../index.html" class="site-name">AniLend</a>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../app.html">Catalog</a>
+            <a href="lend.html" aria-current="page">Lend</a>
+            <a href="inquiries.html">Rental Inquiries</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Lend Equipment</h1>
+        <p class="page-intro">Share a tool you are not using and make it available to nearby farmers. Your listing is saved in this browser.</p>
+
+        <section class="listing-card">
+            <h2>List an Idle Tool</h2>
+            <p class="form-intro">Add the essentials below. Photos, description, and condition notes are optional.</p>
+
+            <form id="listing-form" class="listing-form" novalidate>
+              <div class="listing-form-layout">
+                <section class="listing-photo-column" aria-label="Tool photos">
+                  <label for="listing-photos">Photos (optional, up to 5)</label>
+                  <p id="listing-photos-help" class="field-help">Choose up to 5 photos. They are resized and compressed in this browser to fit 3 MB total. If you skip photos, a category image is used.</p>
+                  <input type="file" id="listing-photos" accept="image/*" multiple aria-describedby="listing-photos-help listing-photos-error" />
+                  <p id="listing-photos-error" class="error-text" role="alert" hidden></p>
+                  <div id="listing-photo-preview" class="listing-photo-gallery" aria-label="Selected photo previews">
+                    <div class="listing-photo-slot listing-photo-cover"><span>Cover photo</span></div>
+                    <div class="listing-photo-slot"><span>Photo 2</span></div>
+                    <div class="listing-photo-slot"><span>Photo 3</span></div>
+                    <div class="listing-photo-slot"><span>Photo 4</span></div>
+                    <div class="listing-photo-slot"><span>Photo 5</span></div>
+                  </div>
+                </section>
+
+                <div class="listing-details-column">
+                  <label for="listing-name">Tool name</label>
+                  <input type="text" id="listing-name" maxlength="80" placeholder="Example: Tractor or Rotary Tiller" />
+
+                  <label for="listing-category">Category</label>
+                  <select id="listing-category">
+                    <option value="">Select a category</option>
+                    <option value="Field Machinery">Field Machinery</option>
+                    <option value="Water & Irrigation">Water &amp; Irrigation</option>
+                    <option value="Power Equipment">Power Equipment</option>
+                    <option value="Crop Care">Crop Care</option>
+                    <option value="Harvesting Equipment">Harvesting Equipment</option>
+                    <option value="Other Farm Equipment">Other Farm Equipment</option>
+                  </select>
+
+                  <label for="listing-rate">Daily rate (₱)</label>
+                  <input type="number" id="listing-rate" min="1" step="1" placeholder="Example: 500" />
+                  <p id="listing-rate-error" class="error-text" role="alert" hidden>Enter a rate above ₱0</p>
+
+                  <label for="listing-description">Tool description (optional)</label>
+                  <textarea id="listing-description" rows="4" maxlength="1000" placeholder="Describe the tool and what it can be used for"></textarea>
+
+                  <label for="listing-municipality">Pickup municipality</label>
+                  <select id="listing-municipality">
+                    <option value="">Select a municipality</option>
+                    <option value="Manolo Fortich, Bukidnon">Manolo Fortich, Bukidnon</option>
+                    <option value="Malaybalay City, Bukidnon">Malaybalay City, Bukidnon</option>
+                    <option value="Valencia City, Bukidnon">Valencia City, Bukidnon</option>
+                    <option value="Impasug-ong, Bukidnon">Impasug-ong, Bukidnon</option>
+                  </select>
+
+                  <label for="listing-condition">Condition (optional)</label>
+                  <textarea id="listing-condition" rows="3" maxlength="500" placeholder="Example: Used twice, starts easily"></textarea>
+                </div>
+              </div>
+
+              <button type="submit">Add Listing</button>
+              <p id="listing-confirmation" class="confirmation-text" role="status" hidden></p>
+            </form>
+        </section>
+    </main>
+    <script src="../script.js"></script>
+</body>
+
+</html>

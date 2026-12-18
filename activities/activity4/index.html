@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AniLend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <a href="index.html" class="site-name">AniLend</a>
+    <nav>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="app.html">Catalog</a>
+      <a href="pages/lend.html">Lend</a>
+      <a href="pages/inquiries.html">Rental Inquiries</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">ANI LEND · BUKIDNON</p>
+        <h1>Rent farming tools from farmers in Bukidnon</h1>
+        <p>
+          Browse farm equipment by category and daily rate, or list your idle
+          tools for other farmers to borrow.
+        </p>
+        <div class="hero-actions">
+          <a href="app.html" class="button-link">Rent a tool</a>
+          <a href="pages/lend.html" class="button-link secondary-link">Lend a tool</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="images/tiller-farm.jpg" alt="A farmer preparing a rice field with a power tiller" />
+        <p class="hero-photo-caption">Tools shared by local farmers</p>
+      </div>
+    </section>
+
+    <section class="categories">
+      <h2>Browse by category</h2>
+      <ul>
+        <li>
+          <a class="category-card" href="app.html?category=Field%20Machinery">
+            <img src="images/compact-tiller.jpg" alt="" loading="lazy" />
+            <span>Field Machinery</span>
+          </a>
+        </li>
+        <li>
+          <a class="category-card" href="app.html?category=Water%20%26%20Irrigation">
+            <img src="images/irrigation-pump-set.jpg" alt="" loading="lazy" />
+            <span>Water &amp; Irrigation</span>
+          </a>
+        </li>
+        <li>
+          <a class="category-card" href="app.html?category=Power%20Equipment">
+            <img src="images/compact-generator.jpg" alt="" loading="lazy" />
+            <span>Power Equipment</span>
+          </a>
+        </li>
+        <li>
+          <a class="category-card" href="app.html?category=Crop%20Care">
+            <img src="images/knapsack-sprayer.jpg" alt="" loading="lazy" />
+            <span>Crop Care</span>
+          </a>
+        </li>
+        <li>
+          <a class="category-card" href="app.html?category=Harvesting%20Equipment">
+            <img src="images/combine-harvester-fallback.jpg" alt="" loading="lazy" />
+            <span>Harvesting Equipment</span>
+          </a>
+        </li>
+        <li>
+          <a class="category-card" href="app.html?category=Other%20Farm%20Equipment">
+            <img src="images/other-farm-equipment.svg" alt="" loading="lazy" />
+            <span>Other Farm Equipment</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="home-about" aria-labelledby="about-title">
+      <div class="home-about-copy">
+        <p class="home-about-eyebrow">ABOUT ANILEND</p>
+        <h2 id="about-title">Making useful tools easier to share</h2>
+        <p>
+          AniLend is a student-built MVP for small-scale farmers in Bukidnon.
+          It explores how a local catalog could help farmers find equipment
+          for short-term work and help owners offer tools that might otherwise
+          sit idle.
+        </p>
+        <p>
+          Browse sample tools, check pickup details, send a rental inquiry, or
+          list equipment to lend. This is a front-end demo: listings and
+          inquiries stay in this browser and do not contact real users.
+        </p>
+      </div>
+      <div class="home-about-highlights" aria-label="AniLend features">
+        <div>
+          <strong>Browse locally</strong>
+          <span>Find sample tools by category, name, and daily rate.</span>
+        </div>
+        <div>
+          <strong>Request a rental</strong>
+          <span>Choose dates and view an estimated rental total.</span>
+        </div>
+        <div>
+          <strong>Share equipment</strong>
+          <span>List idle tools and manage incoming requests.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

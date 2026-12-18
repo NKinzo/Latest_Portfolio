@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equipment Catalog | AniLend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <a href="index.html" class="site-name">AniLend</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="app.html" aria-current="page">Catalog</a>
+      <a href="pages/lend.html">Lend</a>
+      <a href="pages/inquiries.html">Rental Inquiries</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Equipment Catalog</h1>
+    <p class="page-intro">Find equipment shared by farmers around Bukidnon. Choose a tool to see its pickup details and send a rental request.</p>
+    <section class="catalog-controls" aria-label="Search and filter equipment">
+      <div>
+        <label for="search-input">Search tools</label>
+        <input type="search" id="search-input" placeholder="Example: Tiller" oninput="showTools()" />
+      </div>
+      <div>
+        <label for="rate-input">Maximum daily rate (₱)</label>
+        <input type="number" id="rate-input" min="1" step="1" placeholder="Any price" oninput="showTools()" />
+        <p id="rate-error" class="error-text" role="alert" hidden>
+          Enter a rate above ₱0
+        </p>
+      </div>
+    </section>
+
+    <div class="category-filter" role="group" aria-label="Filter by category">
+      <button type="button" data-category="All" onclick="selectCategory('All')">All</button>
+      <button type="button" data-category="Field Machinery" onclick="selectCategory('Field Machinery')">
+        Field Machinery
+      </button>
+      <button type="button" data-category="Water & Irrigation" onclick="selectCategory('Water & Irrigation')">
+        Water &amp; Irrigation
+      </button>
+      <button type="button" data-category="Power Equipment" onclick="selectCategory('Power Equipment')">
+        Power Equipment
+      </button>
+      <button type="button" data-category="Crop Care" onclick="selectCategory('Crop Care')">
+        Crop Care
+      </button>
+      <button type="button" data-category="Harvesting Equipment" onclick="selectCategory('Harvesting Equipment')">
+        Harvesting Equipment
+      </button>
+      <button type="button" data-category="Other Farm Equipment" onclick="selectCategory('Other Farm Equipment')">
+        Other Farm Equipment
+      </button>
+    </div>
+    <div id="tool-grid" aria-live="polite"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>

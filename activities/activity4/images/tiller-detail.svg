@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Rotary tiller detail</title>
+  <desc id="desc">Close view of a rotary tiller's blades and drive wheel.</desc>
+  <rect width="640" height="420" rx="24" fill="#e8eddf"/>
+  <path d="M0 282c112-35 225-27 326 3s212 34 314 3v132H0z" fill="#b9cd9f"/>
+  <circle cx="414" cy="210" r="118" fill="#293d30"/>
+  <circle cx="414" cy="210" r="69" fill="#84966f"/>
+  <circle cx="414" cy="210" r="24" fill="#d9dfcf"/>
+  <path d="m414 92 19 43m91-1-40 23m65 53-47 4m28 91-46-27m-70 150-3-50m-99 4 25-43m-74-72 47-8m-11-97 42 27" stroke="#293d30" stroke-width="15" stroke-linecap="round"/>
+  <path d="M118 177h199l57 56-44 66H105l-28-63z" fill="#4a713e"/>
+  <path d="M144 192h125l31 73H127z" fill="#789e50"/>
+  <path d="M154 191h91l-9-66h-69z" fill="#344b37"/>
+  <path d="M175 143h44v32h-44z" fill="#dc914b"/>
+  <path d="m320 186 60-110 19 11-43 130m30-135 52-28" fill="none" stroke="#344b37" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m135 307-30 65m95-64-17 68m94-67 4 60" fill="none" stroke="#6b8053" stroke-width="9" stroke-linecap="round"/>
+</svg>
